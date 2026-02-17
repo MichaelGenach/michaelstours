@@ -1,0 +1,90 @@
+#lepirteiVeLasadnaDiv {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px; /* הקטנתי מ-20 ל-16 */
+    animation: fadeIn 1.6s ease-out;
+    margin-bottom: 20px; /* מרחק אחיד לפני ה-microcopy */
+  }
+  
+  /* בקובץ Home.css - החלף את הסגנון של הכפתורים */
+  
+  #leyezirat,
+  #lehazmana {
+    position: relative;
+    height: 56px;
+    padding: 0 32px;
+    font-size: clamp(16px, 2vh, 19px);
+    font-weight: 600;
+    color: white;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    z-index: 1;
+    min-width: 240px;
+  }
+  
+  /* כפתור ראשון - שקוף עם גבול */
+  #leyezirat {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none
+  }
+  
+  #leyezirat:hover {
+    background: linear-gradient(135deg, #7c8ff0 0%, #8b5ab8 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(102, 126, 234, 0.4);
+  }
+  
+  #lehazmana {
+    background: rgba(37, 211, 102, 0.9);
+    border-color: rgba(37, 211, 102, 0.5);
+  }
+  
+  #lehazmana:hover {
+    background: rgba(37, 211, 102, 1);
+    border-color: rgba(37, 211, 102, 0.8);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+  }
+  
+  #leyezirat:active,
+  #lehazmana:active {
+    transform: translateY(0);
+  }
+  
+  /* הסרת האפקט המנצנץ */
+  #leyezirat::before,
+  #lehazmana::before {
+    display: none;
+  }
+  
+  #hero-microcopy {
+    font-size: clamp(13px, 1.6vh, 16px);
+    color: rgba(255, 255, 255, 0.85); /* העליתי קצת את הניגודיות */
+    text-align: center;
+    margin-top: 0; /* הורדתי - המרחק מגיע מה-margin-bottom של הדיב למעלה */
+    margin-bottom: 0; /* מיותר - אין צורך */
+    letter-spacing: 0.3px;
+    animation: fadeIn 1.8s ease-out;
+    backdrop-filter: blur(2px);
+    margin-bottom: 40px;
+  }
+  
+  /* למובייל - שמור על המרחקים הקיימים */
+  @media only screen and (max-width: 768px) {
+    #lepirteiVeLasadnaDiv {
+      gap: 14px;
+      margin-bottom: 16px;
+      margin-top: 10px;
+    }
+  
+    #hero-microcopy {
+      margin-top: 2px;
+      margin-bottom: 22px;
+    }
+  }
