@@ -1,0 +1,38 @@
+{
+  "files": {
+    "main.css": "/my-react-site/static/css/main.880f1d82.css",
+    "main.js": "/my-react-site/static/js/main.6c9259cd.js",
+    "static/js/453.bd160f6c.chunk.js": "/my-react-site/static/js/453.bd160f6c.chunk.js",
+    "static/media/yam.mp4": "/my-react-site/static/media/yam.dc0f4a06ec558ab15d52.mp4",
+    "static/media/photo212.jpg": "/my-react-site/static/media/photo212.01887b87e1ab1599c6f6.jpg",
+    "static/media/porfir.mp4": "/my-react-site/static/media/porfir.cae9d6ab8c55a43cbc28.mp4",
+    "static/media/caesareaTour.mp4": "/my-react-site/static/media/caesareaTour.adee40e57ebafaeadfff.mp4",
+    "static/media/telAfek3.jpg": "/my-react-site/static/media/telAfek3.431182f89af4f47ebf67.jpg",
+    "static/media/madregot.mp4": "/my-react-site/static/media/madregot.f9dec257007ce28571fe.mp4",
+    "static/media/photo211.jpg": "/my-react-site/static/media/photo211.543c40b111859aed040e.jpg",
+    "static/media/apolonia.jpg": "/my-react-site/static/media/apolonia.6a5b54e4135e53654696.jpg",
+    "static/media/photo213.jpg": "/my-react-site/static/media/photo213.f94dcc693da51cd36521.jpg",
+    "static/media/thumbNailTours.png": "/my-react-site/static/media/thumbNailTours.0d9762b836ab0d79eaf2.png",
+    "static/media/telAfek2.jpg": "/my-react-site/static/media/telAfek2.ac7aab5a446554ecede7.jpg",
+    "static/media/mekorotHayarkon.jpg": "/my-react-site/static/media/mekorotHayarkon.6f0656f85e6ca2e54500.jpg",
+    "static/media/telAfek.jpg": "/my-react-site/static/media/telAfek.a844ccb32bdb44d83344.jpg",
+    "static/media/tandemCaesarea.jpeg": "/my-react-site/static/media/tandemCaesarea.6972bc8d1b068ceb886f.jpeg",
+    "static/media/photo215.jpg": "/my-react-site/static/media/photo215.3089d6686f8dc6e78a02.jpg",
+    "static/media/photo42.jpg": "/my-react-site/static/media/photo42.ece5d8978252c703f5e4.jpg",
+    "static/media/photo214.jpg": "/my-react-site/static/media/photo214.08d2bce4a23fd85e30e2.jpg",
+    "static/media/photo197.jpg": "/my-react-site/static/media/photo197.e966376a7d3311b90314.jpg",
+    "static/media/bootstrap-icons.woff?": "/my-react-site/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/photo255.jpg": "/my-react-site/static/media/photo255.c2e2ee3f038835d51a8e.jpg",
+    "static/media/bootstrap-icons.woff2?": "/my-react-site/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/cheesWine.jpeg": "/my-react-site/static/media/cheesWine.92ace0b23d48aa34d918.jpeg",
+    "static/media/caesareaTour2.jpg": "/my-react-site/static/media/caesareaTour2.f0f75c852835e7c54beb.jpg",
+    "index.html": "/my-react-site/index.html",
+    "main.880f1d82.css.map": "/my-react-site/static/css/main.880f1d82.css.map",
+    "main.6c9259cd.js.map": "/my-react-site/static/js/main.6c9259cd.js.map",
+    "453.bd160f6c.chunk.js.map": "/my-react-site/static/js/453.bd160f6c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.880f1d82.css",
+    "static/js/main.6c9259cd.js"
+  ]
+}
